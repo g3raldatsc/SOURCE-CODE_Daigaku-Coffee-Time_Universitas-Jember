@@ -1,0 +1,613 @@
+﻿tahun_validasi,fitur,koefisien,model
+2015,hujan_hari_mm_ln,0.10748684744566774,LR ringkas H0
+2016,hujan_hari_mm_ln,0.15454925355776183,LR ringkas H0
+2017,hujan_hari_mm_ln,0.15668041050119802,LR ringkas H0
+2018,hujan_hari_mm_ln,0.2599682258449434,LR ringkas H0
+2019,hujan_hari_mm_ln,0.26000728991492505,LR ringkas H0
+2020,hujan_hari_mm_ln,0.2818129962141933,LR ringkas H0
+2021,hujan_hari_mm_ln,0.2830829654941136,LR ringkas H0
+2022,hujan_hari_mm_ln,0.4697478809056255,LR ringkas H0
+2023,hujan_hari_mm_ln,0.30666583686708065,LR ringkas H0
+2015,jam_berhujan_ln,0.3964344551258425,LR ringkas H0
+2016,jam_berhujan_ln,0.3267291342658842,LR ringkas H0
+2017,jam_berhujan_ln,0.3672400566727443,LR ringkas H0
+2018,jam_berhujan_ln,0.33808063143110134,LR ringkas H0
+2019,jam_berhujan_ln,0.33297363462560126,LR ringkas H0
+2020,jam_berhujan_ln,0.34583815588072897,LR ringkas H0
+2021,jam_berhujan_ln,0.3448061503156917,LR ringkas H0
+2022,jam_berhujan_ln,0.20728668064907696,LR ringkas H0
+2023,jam_berhujan_ln,0.3406187217288772,LR ringkas H0
+2015,kum_3h_mm_ln,0.24789310562606226,LR ringkas H0
+2016,kum_3h_mm_ln,0.2829737246642396,LR ringkas H0
+2017,kum_3h_mm_ln,0.24965484975830918,LR ringkas H0
+2018,kum_3h_mm_ln,0.24688948667756414,LR ringkas H0
+2019,kum_3h_mm_ln,0.2669799169708583,LR ringkas H0
+2020,kum_3h_mm_ln,0.24497961285115874,LR ringkas H0
+2021,kum_3h_mm_ln,0.30093526229567114,LR ringkas H0
+2022,kum_3h_mm_ln,0.2332512855697875,LR ringkas H0
+2023,kum_3h_mm_ln,0.3395903516418053,LR ringkas H0
+2015,kum_7h_mm_ln,0.42989103357543584,LR ringkas H0
+2016,kum_7h_mm_ln,0.540850984863765,LR ringkas H0
+2017,kum_7h_mm_ln,0.46495579757065053,LR ringkas H0
+2018,kum_7h_mm_ln,0.48371673281487815,LR ringkas H0
+2019,kum_7h_mm_ln,0.5168372096723427,LR ringkas H0
+2020,kum_7h_mm_ln,0.42961815795719205,LR ringkas H0
+2021,kum_7h_mm_ln,0.32217512984395785,LR ringkas H0
+2022,kum_7h_mm_ln,0.35241075419327245,LR ringkas H0
+2023,kum_7h_mm_ln,0.4218454112086824,LR ringkas H0
+2015,kum_14h_mm_ln,0.4827708153415035,LR ringkas H0
+2016,kum_14h_mm_ln,0.50612079713168,LR ringkas H0
+2017,kum_14h_mm_ln,0.43747563152194285,LR ringkas H0
+2018,kum_14h_mm_ln,0.4017373870050521,LR ringkas H0
+2019,kum_14h_mm_ln,0.4226513155429365,LR ringkas H0
+2020,kum_14h_mm_ln,0.5332316879044818,LR ringkas H0
+2021,kum_14h_mm_ln,0.4192445948290138,LR ringkas H0
+2022,kum_14h_mm_ln,0.37228061069752405,LR ringkas H0
+2023,kum_14h_mm_ln,0.3380623547696514,LR ringkas H0
+2015,kum_30h_mm_ln,0.41548094249925227,LR ringkas H0
+2016,kum_30h_mm_ln,0.5098098436234081,LR ringkas H0
+2017,kum_30h_mm_ln,0.4151650316396585,LR ringkas H0
+2018,kum_30h_mm_ln,0.46001667972987453,LR ringkas H0
+2019,kum_30h_mm_ln,0.4125858917325481,LR ringkas H0
+2020,kum_30h_mm_ln,0.46280497178428986,LR ringkas H0
+2021,kum_30h_mm_ln,0.49192167251116165,LR ringkas H0
+2022,kum_30h_mm_ln,0.4164369032260906,LR ringkas H0
+2023,kum_30h_mm_ln,0.4577099445400088,LR ringkas H0
+2015,hujan_hari_mm_ln,0.09871693770121898,LR ringkas H0 +bulan
+2016,hujan_hari_mm_ln,0.152592958894674,LR ringkas H0 +bulan
+2017,hujan_hari_mm_ln,0.13188037847787712,LR ringkas H0 +bulan
+2018,hujan_hari_mm_ln,0.25270843129706516,LR ringkas H0 +bulan
+2019,hujan_hari_mm_ln,0.2745233918355199,LR ringkas H0 +bulan
+2020,hujan_hari_mm_ln,0.3072824875111757,LR ringkas H0 +bulan
+2021,hujan_hari_mm_ln,0.30902245766195363,LR ringkas H0 +bulan
+2022,hujan_hari_mm_ln,0.3823108505606232,LR ringkas H0 +bulan
+2023,hujan_hari_mm_ln,0.2542631960765525,LR ringkas H0 +bulan
+2015,jam_berhujan_ln,0.3950465750575913,LR ringkas H0 +bulan
+2016,jam_berhujan_ln,0.3044071885203079,LR ringkas H0 +bulan
+2017,jam_berhujan_ln,0.34661207586151294,LR ringkas H0 +bulan
+2018,jam_berhujan_ln,0.3197546578938131,LR ringkas H0 +bulan
+2019,jam_berhujan_ln,0.2977595175180635,LR ringkas H0 +bulan
+2020,jam_berhujan_ln,0.3118650275583897,LR ringkas H0 +bulan
+2021,jam_berhujan_ln,0.3056727434530426,LR ringkas H0 +bulan
+2022,jam_berhujan_ln,0.24681011709008696,LR ringkas H0 +bulan
+2023,jam_berhujan_ln,0.37715940120187064,LR ringkas H0 +bulan
+2015,kum_3h_mm_ln,0.2573837126947929,LR ringkas H0 +bulan
+2016,kum_3h_mm_ln,0.2993656187581642,LR ringkas H0 +bulan
+2017,kum_3h_mm_ln,0.2556960852922657,LR ringkas H0 +bulan
+2018,kum_3h_mm_ln,0.26279838344208056,LR ringkas H0 +bulan
+2019,kum_3h_mm_ln,0.2832371562865358,LR ringkas H0 +bulan
+2020,kum_3h_mm_ln,0.25984234453707605,LR ringkas H0 +bulan
+2021,kum_3h_mm_ln,0.3275304203595868,LR ringkas H0 +bulan
+2022,kum_3h_mm_ln,0.22483243789327312,LR ringkas H0 +bulan
+2023,kum_3h_mm_ln,0.3431619291077406,LR ringkas H0 +bulan
+2015,kum_7h_mm_ln,0.41668804354651345,LR ringkas H0 +bulan
+2016,kum_7h_mm_ln,0.549927501056265,LR ringkas H0 +bulan
+2017,kum_7h_mm_ln,0.4613384539883709,LR ringkas H0 +bulan
+2018,kum_7h_mm_ln,0.47162759213828165,LR ringkas H0 +bulan
+2019,kum_7h_mm_ln,0.5148208386368411,LR ringkas H0 +bulan
+2020,kum_7h_mm_ln,0.42130674286883146,LR ringkas H0 +bulan
+2021,kum_7h_mm_ln,0.317885957083762,LR ringkas H0 +bulan
+2022,kum_7h_mm_ln,0.364780896116856,LR ringkas H0 +bulan
+2023,kum_7h_mm_ln,0.4293092968047246,LR ringkas H0 +bulan
+2015,kum_14h_mm_ln,0.4029985762368276,LR ringkas H0 +bulan
+2016,kum_14h_mm_ln,0.40904134180827545,LR ringkas H0 +bulan
+2017,kum_14h_mm_ln,0.3620973586992959,LR ringkas H0 +bulan
+2018,kum_14h_mm_ln,0.32263140198101864,LR ringkas H0 +bulan
+2019,kum_14h_mm_ln,0.35110934852693926,LR ringkas H0 +bulan
+2020,kum_14h_mm_ln,0.47539213195078084,LR ringkas H0 +bulan
+2021,kum_14h_mm_ln,0.3605722349691556,LR ringkas H0 +bulan
+2022,kum_14h_mm_ln,0.3241707778510328,LR ringkas H0 +bulan
+2023,kum_14h_mm_ln,0.2738400458208694,LR ringkas H0 +bulan
+2015,kum_30h_mm_ln,0.16984578143669984,LR ringkas H0 +bulan
+2016,kum_30h_mm_ln,0.22763553786852142,LR ringkas H0 +bulan
+2017,kum_30h_mm_ln,0.16299203917378485,LR ringkas H0 +bulan
+2018,kum_30h_mm_ln,0.2136485016017861,LR ringkas H0 +bulan
+2019,kum_30h_mm_ln,0.1937705178876375,LR ringkas H0 +bulan
+2020,kum_30h_mm_ln,0.2488803530642799,LR ringkas H0 +bulan
+2021,kum_30h_mm_ln,0.29224002678662653,LR ringkas H0 +bulan
+2022,kum_30h_mm_ln,0.2647610639692319,LR ringkas H0 +bulan
+2023,kum_30h_mm_ln,0.4092263336018413,LR ringkas H0 +bulan
+2015,bulan_sin,0.4007525072980453,LR ringkas H0 +bulan
+2016,bulan_sin,0.4349082071558135,LR ringkas H0 +bulan
+2017,bulan_sin,0.45476727922959104,LR ringkas H0 +bulan
+2018,bulan_sin,0.42795996410652243,LR ringkas H0 +bulan
+2019,bulan_sin,0.34281264265372907,LR ringkas H0 +bulan
+2020,bulan_sin,0.3242086672687671,LR ringkas H0 +bulan
+2021,bulan_sin,0.28837960999580203,LR ringkas H0 +bulan
+2022,bulan_sin,0.24290867282876047,LR ringkas H0 +bulan
+2023,bulan_sin,0.07537734245795728,LR ringkas H0 +bulan
+2015,bulan_cos,0.29321763188256245,LR ringkas H0 +bulan
+2016,bulan_cos,0.3181512249983004,LR ringkas H0 +bulan
+2017,bulan_cos,0.36798428651189896,LR ringkas H0 +bulan
+2018,bulan_cos,0.37458812938513497,LR ringkas H0 +bulan
+2019,bulan_cos,0.27053473396932215,LR ringkas H0 +bulan
+2020,bulan_cos,0.2120428671465484,LR ringkas H0 +bulan
+2021,bulan_cos,0.1718528468419643,LR ringkas H0 +bulan
+2022,bulan_cos,0.27378493023411443,LR ringkas H0 +bulan
+2023,bulan_cos,0.2502073672026512,LR ringkas H0 +bulan
+2015,hujan_hari_mm_lag1_ln,0.19190360869879727,LR ringkas H1
+2016,hujan_hari_mm_lag1_ln,0.2280213183119514,LR ringkas H1
+2017,hujan_hari_mm_lag1_ln,0.13100606324871664,LR ringkas H1
+2018,hujan_hari_mm_lag1_ln,0.12701961745373458,LR ringkas H1
+2019,hujan_hari_mm_lag1_ln,0.09220444915156657,LR ringkas H1
+2020,hujan_hari_mm_lag1_ln,0.11635661199888317,LR ringkas H1
+2021,hujan_hari_mm_lag1_ln,0.11262792004367292,LR ringkas H1
+2022,hujan_hari_mm_lag1_ln,0.17488970867784456,LR ringkas H1
+2023,hujan_hari_mm_lag1_ln,0.17126746762859152,LR ringkas H1
+2015,jam_berhujan_lag1_ln,0.2419640855270411,LR ringkas H1
+2016,jam_berhujan_lag1_ln,0.04434544943628513,LR ringkas H1
+2017,jam_berhujan_lag1_ln,0.14595949271992795,LR ringkas H1
+2018,jam_berhujan_lag1_ln,0.16224768050164667,LR ringkas H1
+2019,jam_berhujan_lag1_ln,0.19671971863378246,LR ringkas H1
+2020,jam_berhujan_lag1_ln,0.1997512014311649,LR ringkas H1
+2021,jam_berhujan_lag1_ln,0.17602306010178898,LR ringkas H1
+2022,jam_berhujan_lag1_ln,0.11059972080473277,LR ringkas H1
+2023,jam_berhujan_lag1_ln,0.24354919373223022,LR ringkas H1
+2015,kum_3h_mm_lag1_ln,0.3540573766403122,LR ringkas H1
+2016,kum_3h_mm_lag1_ln,0.49377342151142517,LR ringkas H1
+2017,kum_3h_mm_lag1_ln,0.45329980975021456,LR ringkas H1
+2018,kum_3h_mm_lag1_ln,0.4086488575656361,LR ringkas H1
+2019,kum_3h_mm_lag1_ln,0.4571278807644216,LR ringkas H1
+2020,kum_3h_mm_lag1_ln,0.3595777940070558,LR ringkas H1
+2021,kum_3h_mm_lag1_ln,0.36835751595492455,LR ringkas H1
+2022,kum_3h_mm_lag1_ln,0.2528741364941575,LR ringkas H1
+2023,kum_3h_mm_lag1_ln,0.23479794147966002,LR ringkas H1
+2015,kum_7h_mm_lag1_ln,0.38368801116708684,LR ringkas H1
+2016,kum_7h_mm_lag1_ln,0.46157644265893427,LR ringkas H1
+2017,kum_7h_mm_lag1_ln,0.3997365641328428,LR ringkas H1
+2018,kum_7h_mm_lag1_ln,0.45782887645208126,LR ringkas H1
+2019,kum_7h_mm_lag1_ln,0.45121326528854533,LR ringkas H1
+2020,kum_7h_mm_lag1_ln,0.3511190918173783,LR ringkas H1
+2021,kum_7h_mm_lag1_ln,0.2546686526858533,LR ringkas H1
+2022,kum_7h_mm_lag1_ln,0.3028712419749436,LR ringkas H1
+2023,kum_7h_mm_lag1_ln,0.3421603882325719,LR ringkas H1
+2015,kum_14h_mm_lag1_ln,0.3704583944436612,LR ringkas H1
+2016,kum_14h_mm_lag1_ln,0.384045600683742,LR ringkas H1
+2017,kum_14h_mm_lag1_ln,0.3602051040485791,LR ringkas H1
+2018,kum_14h_mm_lag1_ln,0.31996957448721064,LR ringkas H1
+2019,kum_14h_mm_lag1_ln,0.3237802964879454,LR ringkas H1
+2020,kum_14h_mm_lag1_ln,0.4663632876896615,LR ringkas H1
+2021,kum_14h_mm_lag1_ln,0.37546790972706584,LR ringkas H1
+2022,kum_14h_mm_lag1_ln,0.3699519189624774,LR ringkas H1
+2023,kum_14h_mm_lag1_ln,0.3028063979970377,LR ringkas H1
+2015,kum_30h_mm_lag1_ln,0.3923162710897055,LR ringkas H1
+2016,kum_30h_mm_lag1_ln,0.4599990410274847,LR ringkas H1
+2017,kum_30h_mm_lag1_ln,0.39869700963889704,LR ringkas H1
+2018,kum_30h_mm_lag1_ln,0.43966427168868966,LR ringkas H1
+2019,kum_30h_mm_lag1_ln,0.3902468649128719,LR ringkas H1
+2020,kum_30h_mm_lag1_ln,0.44920449769194115,LR ringkas H1
+2021,kum_30h_mm_lag1_ln,0.510141822919039,LR ringkas H1
+2022,kum_30h_mm_lag1_ln,0.4950976217650746,LR ringkas H1
+2023,kum_30h_mm_lag1_ln,0.5548196701690709,LR ringkas H1
+2015,hujan_hari_mm_lag1_ln,0.17382049189817475,LR ringkas H1 +bulan
+2016,hujan_hari_mm_lag1_ln,0.17684235539386733,LR ringkas H1 +bulan
+2017,hujan_hari_mm_lag1_ln,0.18177640706798273,LR ringkas H1 +bulan
+2018,hujan_hari_mm_lag1_ln,0.17290347942376574,LR ringkas H1 +bulan
+2019,hujan_hari_mm_lag1_ln,0.17320613674782026,LR ringkas H1 +bulan
+2020,hujan_hari_mm_lag1_ln,0.21212214852799038,LR ringkas H1 +bulan
+2021,hujan_hari_mm_lag1_ln,0.19800815332358074,LR ringkas H1 +bulan
+2022,hujan_hari_mm_lag1_ln,0.2570431231265269,LR ringkas H1 +bulan
+2023,hujan_hari_mm_lag1_ln,0.21005307803793624,LR ringkas H1 +bulan
+2015,jam_berhujan_lag1_ln,0.23715683584046693,LR ringkas H1 +bulan
+2016,jam_berhujan_lag1_ln,0.04929672153268149,LR ringkas H1 +bulan
+2017,jam_berhujan_lag1_ln,0.07983073356354979,LR ringkas H1 +bulan
+2018,jam_berhujan_lag1_ln,0.127914384280405,LR ringkas H1 +bulan
+2019,jam_berhujan_lag1_ln,0.13765752189031744,LR ringkas H1 +bulan
+2020,jam_berhujan_lag1_ln,0.13367384647493852,LR ringkas H1 +bulan
+2021,jam_berhujan_lag1_ln,0.12122475638225064,LR ringkas H1 +bulan
+2022,jam_berhujan_lag1_ln,0.042989663051692474,LR ringkas H1 +bulan
+2023,jam_berhujan_lag1_ln,0.1627353011651099,LR ringkas H1 +bulan
+2015,kum_3h_mm_lag1_ln,0.3621507614343519,LR ringkas H1 +bulan
+2016,kum_3h_mm_lag1_ln,0.5203630750663018,LR ringkas H1 +bulan
+2017,kum_3h_mm_lag1_ln,0.480318261463755,LR ringkas H1 +bulan
+2018,kum_3h_mm_lag1_ln,0.38088776312028155,LR ringkas H1 +bulan
+2019,kum_3h_mm_lag1_ln,0.45015107184715103,LR ringkas H1 +bulan
+2020,kum_3h_mm_lag1_ln,0.35382060175746033,LR ringkas H1 +bulan
+2021,kum_3h_mm_lag1_ln,0.35960361266786506,LR ringkas H1 +bulan
+2022,kum_3h_mm_lag1_ln,0.2484286487757682,LR ringkas H1 +bulan
+2023,kum_3h_mm_lag1_ln,0.258496726769076,LR ringkas H1 +bulan
+2015,kum_7h_mm_lag1_ln,0.35934689052300023,LR ringkas H1 +bulan
+2016,kum_7h_mm_lag1_ln,0.4591089161458762,LR ringkas H1 +bulan
+2017,kum_7h_mm_lag1_ln,0.3385846780137723,LR ringkas H1 +bulan
+2018,kum_7h_mm_lag1_ln,0.3415486541978572,LR ringkas H1 +bulan
+2019,kum_7h_mm_lag1_ln,0.3492522634143751,LR ringkas H1 +bulan
+2020,kum_7h_mm_lag1_ln,0.24495293935487367,LR ringkas H1 +bulan
+2021,kum_7h_mm_lag1_ln,0.16922328863181368,LR ringkas H1 +bulan
+2022,kum_7h_mm_lag1_ln,0.20340434362618978,LR ringkas H1 +bulan
+2023,kum_7h_mm_lag1_ln,0.32845421378008327,LR ringkas H1 +bulan
+2015,kum_14h_mm_lag1_ln,0.2789342145842351,LR ringkas H1 +bulan
+2016,kum_14h_mm_lag1_ln,0.2908398661433126,LR ringkas H1 +bulan
+2017,kum_14h_mm_lag1_ln,0.19244802537070915,LR ringkas H1 +bulan
+2018,kum_14h_mm_lag1_ln,0.13282454393565402,LR ringkas H1 +bulan
+2019,kum_14h_mm_lag1_ln,0.14535423249908472,LR ringkas H1 +bulan
+2020,kum_14h_mm_lag1_ln,0.25348786388911726,LR ringkas H1 +bulan
+2021,kum_14h_mm_lag1_ln,0.18536915983251218,LR ringkas H1 +bulan
+2022,kum_14h_mm_lag1_ln,0.17867263979122505,LR ringkas H1 +bulan
+2023,kum_14h_mm_lag1_ln,0.22577868497958598,LR ringkas H1 +bulan
+2015,kum_30h_mm_lag1_ln,0.14991090679054964,LR ringkas H1 +bulan
+2016,kum_30h_mm_lag1_ln,0.20874889453766465,LR ringkas H1 +bulan
+2017,kum_30h_mm_lag1_ln,0.06427456002070746,LR ringkas H1 +bulan
+2018,kum_30h_mm_lag1_ln,0.08805255776287413,LR ringkas H1 +bulan
+2019,kum_30h_mm_lag1_ln,0.07684605828150354,LR ringkas H1 +bulan
+2020,kum_30h_mm_lag1_ln,0.1171599861001887,LR ringkas H1 +bulan
+2021,kum_30h_mm_lag1_ln,0.18614327829998756,LR ringkas H1 +bulan
+2022,kum_30h_mm_lag1_ln,0.20521617878561327,LR ringkas H1 +bulan
+2023,kum_30h_mm_lag1_ln,0.4585139690853905,LR ringkas H1 +bulan
+2015,bulan_sin,0.40804779570390126,LR ringkas H1 +bulan
+2016,bulan_sin,0.43982842589239346,LR ringkas H1 +bulan
+2017,bulan_sin,0.5384648129927097,LR ringkas H1 +bulan
+2018,bulan_sin,0.5261510248502843,LR ringkas H1 +bulan
+2019,bulan_sin,0.44246888071334933,LR ringkas H1 +bulan
+2020,bulan_sin,0.4595665899472501,LR ringkas H1 +bulan
+2021,bulan_sin,0.4340005739301245,LR ringkas H1 +bulan
+2022,bulan_sin,0.3702758257062656,LR ringkas H1 +bulan
+2023,bulan_sin,0.09322289296744425,LR ringkas H1 +bulan
+2015,bulan_cos,0.31978942214835593,LR ringkas H1 +bulan
+2016,bulan_cos,0.32973232393575314,LR ringkas H1 +bulan
+2017,bulan_cos,0.4554504572369702,LR ringkas H1 +bulan
+2018,bulan_cos,0.4816245657324048,LR ringkas H1 +bulan
+2019,bulan_cos,0.3765156730702287,LR ringkas H1 +bulan
+2020,bulan_cos,0.34670660708442463,LR ringkas H1 +bulan
+2021,bulan_cos,0.30016527938583915,LR ringkas H1 +bulan
+2022,bulan_cos,0.41290636059762087,LR ringkas H1 +bulan
+2023,bulan_cos,0.29002577828433385,LR ringkas H1 +bulan
+2015,hujan_hari_mm_ln,-0.03404086755454019,LR penuh H0
+2016,hujan_hari_mm_ln,0.0925121795069515,LR penuh H0
+2017,hujan_hari_mm_ln,0.12445480014855503,LR penuh H0
+2018,hujan_hari_mm_ln,0.26987820320280564,LR penuh H0
+2019,hujan_hari_mm_ln,0.19691884517841315,LR penuh H0
+2020,hujan_hari_mm_ln,0.28568542812827963,LR penuh H0
+2021,hujan_hari_mm_ln,0.33091254736404874,LR penuh H0
+2022,hujan_hari_mm_ln,0.48609712827046997,LR penuh H0
+2023,hujan_hari_mm_ln,0.24792979923813288,LR penuh H0
+2015,hujan_maks_jam_mm_ln,0.12363475358730211,LR penuh H0
+2016,hujan_maks_jam_mm_ln,0.1852233001287647,LR penuh H0
+2017,hujan_maks_jam_mm_ln,0.11676408990230258,LR penuh H0
+2018,hujan_maks_jam_mm_ln,0.09286006121907116,LR penuh H0
+2019,hujan_maks_jam_mm_ln,0.058031458231929525,LR penuh H0
+2020,hujan_maks_jam_mm_ln,0.022591695831529757,LR penuh H0
+2021,hujan_maks_jam_mm_ln,0.00660494885306262,LR penuh H0
+2022,hujan_maks_jam_mm_ln,-0.07422367338429996,LR penuh H0
+2023,hujan_maks_jam_mm_ln,-0.007134004011389722,LR penuh H0
+2015,jam_berhujan_ln,0.4499999355579565,LR penuh H0
+2016,jam_berhujan_ln,0.3704016610525258,LR penuh H0
+2017,jam_berhujan_ln,0.43050628581484124,LR penuh H0
+2018,jam_berhujan_ln,0.3617136058492677,LR penuh H0
+2019,jam_berhujan_ln,0.32881089635319266,LR penuh H0
+2020,jam_berhujan_ln,0.29544031201918525,LR penuh H0
+2021,jam_berhujan_ln,0.2720162124487472,LR penuh H0
+2022,jam_berhujan_ln,0.22090521498643972,LR penuh H0
+2023,jam_berhujan_ln,0.3725837506003121,LR penuh H0
+2015,kum_2h_mm_ln,0.056358128433341155,LR penuh H0
+2016,kum_2h_mm_ln,-0.040769116651392365,LR penuh H0
+2017,kum_2h_mm_ln,-0.05975705138270105,LR penuh H0
+2018,kum_2h_mm_ln,-0.046646094663741824,LR penuh H0
+2019,kum_2h_mm_ln,-0.028819800189917345,LR penuh H0
+2020,kum_2h_mm_ln,-0.04406013190878827,LR penuh H0
+2021,kum_2h_mm_ln,-0.02386837589851821,LR penuh H0
+2022,kum_2h_mm_ln,0.0029519103711895733,LR penuh H0
+2023,kum_2h_mm_ln,0.08906328327985008,LR penuh H0
+2015,kum_3h_mm_ln,0.09404818866963896,LR penuh H0
+2016,kum_3h_mm_ln,0.0769179221942264,LR penuh H0
+2017,kum_3h_mm_ln,0.09758866700152402,LR penuh H0
+2018,kum_3h_mm_ln,0.08855440917984078,LR penuh H0
+2019,kum_3h_mm_ln,0.15440415741735244,LR penuh H0
+2020,kum_3h_mm_ln,0.17485066055295032,LR penuh H0
+2021,kum_3h_mm_ln,0.20798873879254506,LR penuh H0
+2022,kum_3h_mm_ln,0.08884728478459519,LR penuh H0
+2023,kum_3h_mm_ln,0.1628380124958958,LR penuh H0
+2015,kum_5h_mm_ln,0.2182253821533348,LR penuh H0
+2016,kum_5h_mm_ln,0.2955166592453392,LR penuh H0
+2017,kum_5h_mm_ln,0.26670153819289444,LR penuh H0
+2018,kum_5h_mm_ln,0.24675635427468323,LR penuh H0
+2019,kum_5h_mm_ln,0.3414033678227767,LR penuh H0
+2020,kum_5h_mm_ln,0.3016639503980046,LR penuh H0
+2021,kum_5h_mm_ln,0.2823875818441594,LR penuh H0
+2022,kum_5h_mm_ln,0.18628065605575575,LR penuh H0
+2023,kum_5h_mm_ln,0.1764789694659174,LR penuh H0
+2015,kum_7h_mm_ln,0.32613229467183036,LR penuh H0
+2016,kum_7h_mm_ln,0.4358065029718871,LR penuh H0
+2017,kum_7h_mm_ln,0.3881684811184434,LR penuh H0
+2018,kum_7h_mm_ln,0.41434656797811004,LR penuh H0
+2019,kum_7h_mm_ln,0.421668602469754,LR penuh H0
+2020,kum_7h_mm_ln,0.32513537983194507,LR penuh H0
+2021,kum_7h_mm_ln,0.1844543758170026,LR penuh H0
+2022,kum_7h_mm_ln,0.2675570230712748,LR penuh H0
+2023,kum_7h_mm_ln,0.356687497441658,LR penuh H0
+2015,kum_14h_mm_ln,0.4599995736750442,LR penuh H0
+2016,kum_14h_mm_ln,0.4307021525028182,LR penuh H0
+2017,kum_14h_mm_ln,0.38639207292087596,LR penuh H0
+2018,kum_14h_mm_ln,0.32234645513409205,LR penuh H0
+2019,kum_14h_mm_ln,0.37402215885704354,LR penuh H0
+2020,kum_14h_mm_ln,0.49182748038023466,LR penuh H0
+2021,kum_14h_mm_ln,0.3488858558231254,LR penuh H0
+2022,kum_14h_mm_ln,0.3456203166877607,LR penuh H0
+2023,kum_14h_mm_ln,0.30500580938683763,LR penuh H0
+2015,kum_30h_mm_ln,0.38156766549180526,LR penuh H0
+2016,kum_30h_mm_ln,0.4916617768978895,LR penuh H0
+2017,kum_30h_mm_ln,0.39127298731356813,LR penuh H0
+2018,kum_30h_mm_ln,0.4491714214633729,LR penuh H0
+2019,kum_30h_mm_ln,0.3921328162752212,LR penuh H0
+2020,kum_30h_mm_ln,0.41647112678868453,LR penuh H0
+2021,kum_30h_mm_ln,0.4387022222286715,LR penuh H0
+2022,kum_30h_mm_ln,0.42300824208942234,LR penuh H0
+2023,kum_30h_mm_ln,0.5081871780043478,LR penuh H0
+2015,hujan_hari_mm_ln,-0.053001910701401936,LR penuh H0 +bulan
+2016,hujan_hari_mm_ln,0.014581608110206888,LR penuh H0 +bulan
+2017,hujan_hari_mm_ln,0.050194481472996696,LR penuh H0 +bulan
+2018,hujan_hari_mm_ln,0.17726037019691115,LR penuh H0 +bulan
+2019,hujan_hari_mm_ln,0.28913403439189433,LR penuh H0 +bulan
+2020,hujan_hari_mm_ln,0.3155320108233088,LR penuh H0 +bulan
+2021,hujan_hari_mm_ln,0.35200324210148276,LR penuh H0 +bulan
+2022,hujan_hari_mm_ln,0.454372273760382,LR penuh H0 +bulan
+2023,hujan_hari_mm_ln,0.21577455264411255,LR penuh H0 +bulan
+2015,hujan_maks_jam_mm_ln,0.11533257142486453,LR penuh H0 +bulan
+2016,hujan_maks_jam_mm_ln,0.12492538757090357,LR penuh H0 +bulan
+2017,hujan_maks_jam_mm_ln,0.10819233741262047,LR penuh H0 +bulan
+2018,hujan_maks_jam_mm_ln,0.09454929682856943,LR penuh H0 +bulan
+2019,hujan_maks_jam_mm_ln,0.001272880033273506,LR penuh H0 +bulan
+2020,hujan_maks_jam_mm_ln,0.02275795706175685,LR penuh H0 +bulan
+2021,hujan_maks_jam_mm_ln,-0.024526780823351954,LR penuh H0 +bulan
+2022,hujan_maks_jam_mm_ln,-0.061731315743975744,LR penuh H0 +bulan
+2023,hujan_maks_jam_mm_ln,0.0002368960805069556,LR penuh H0 +bulan
+2015,jam_berhujan_ln,0.4222724409998046,LR penuh H0 +bulan
+2016,jam_berhujan_ln,0.33073762352192615,LR penuh H0 +bulan
+2017,jam_berhujan_ln,0.34941145000859036,LR penuh H0 +bulan
+2018,jam_berhujan_ln,0.32311557807078134,LR penuh H0 +bulan
+2019,jam_berhujan_ln,0.2922848702688215,LR penuh H0 +bulan
+2020,jam_berhujan_ln,0.28673258254426703,LR penuh H0 +bulan
+2021,jam_berhujan_ln,0.2713564012309091,LR penuh H0 +bulan
+2022,jam_berhujan_ln,0.21161483284349616,LR penuh H0 +bulan
+2023,jam_berhujan_ln,0.3530375112613036,LR penuh H0 +bulan
+2015,kum_2h_mm_ln,0.07514270748879973,LR penuh H0 +bulan
+2016,kum_2h_mm_ln,0.03763250498587552,LR penuh H0 +bulan
+2017,kum_2h_mm_ln,0.009515888464973473,LR penuh H0 +bulan
+2018,kum_2h_mm_ln,0.008003875699349381,LR penuh H0 +bulan
+2019,kum_2h_mm_ln,-0.04270018008470289,LR penuh H0 +bulan
+2020,kum_2h_mm_ln,-0.05174588868443907,LR penuh H0 +bulan
+2021,kum_2h_mm_ln,-0.015936319450002564,LR penuh H0 +bulan
+2022,kum_2h_mm_ln,0.04237885514386896,LR penuh H0 +bulan
+2023,kum_2h_mm_ln,0.09393048024246463,LR penuh H0 +bulan
+2015,kum_3h_mm_ln,0.13372598233888283,LR penuh H0 +bulan
+2016,kum_3h_mm_ln,0.17957914651712673,LR penuh H0 +bulan
+2017,kum_3h_mm_ln,0.1690989309949188,LR penuh H0 +bulan
+2018,kum_3h_mm_ln,0.16262319400050274,LR penuh H0 +bulan
+2019,kum_3h_mm_ln,0.1661606492023517,LR penuh H0 +bulan
+2020,kum_3h_mm_ln,0.17014303794814425,LR penuh H0 +bulan
+2021,kum_3h_mm_ln,0.2155570265507657,LR penuh H0 +bulan
+2022,kum_3h_mm_ln,0.13489829715725535,LR penuh H0 +bulan
+2023,kum_3h_mm_ln,0.16487252869255456,LR penuh H0 +bulan
+2015,kum_5h_mm_ln,0.26465882620409753,LR penuh H0 +bulan
+2016,kum_5h_mm_ln,0.3591362657852059,LR penuh H0 +bulan
+2017,kum_5h_mm_ln,0.3078672825176655,LR penuh H0 +bulan
+2018,kum_5h_mm_ln,0.3017168262235779,LR penuh H0 +bulan
+2019,kum_5h_mm_ln,0.37833792735071914,LR penuh H0 +bulan
+2020,kum_5h_mm_ln,0.30213917185271544,LR penuh H0 +bulan
+2021,kum_5h_mm_ln,0.2972249960489594,LR penuh H0 +bulan
+2022,kum_5h_mm_ln,0.21682841839147615,LR penuh H0 +bulan
+2023,kum_5h_mm_ln,0.1890722082089588,LR penuh H0 +bulan
+2015,kum_7h_mm_ln,0.34462167851413167,LR penuh H0 +bulan
+2016,kum_7h_mm_ln,0.43202756651054997,LR penuh H0 +bulan
+2017,kum_7h_mm_ln,0.37634738231044673,LR penuh H0 +bulan
+2018,kum_7h_mm_ln,0.41120677611821865,LR penuh H0 +bulan
+2019,kum_7h_mm_ln,0.4349787954743217,LR penuh H0 +bulan
+2020,kum_7h_mm_ln,0.31223878707713865,LR penuh H0 +bulan
+2021,kum_7h_mm_ln,0.19630350083225573,LR penuh H0 +bulan
+2022,kum_7h_mm_ln,0.2613257678836681,LR penuh H0 +bulan
+2023,kum_7h_mm_ln,0.33441630388205257,LR penuh H0 +bulan
+2015,kum_14h_mm_ln,0.3749568909374568,LR penuh H0 +bulan
+2016,kum_14h_mm_ln,0.30277938338687793,LR penuh H0 +bulan
+2017,kum_14h_mm_ln,0.2653496887228959,LR penuh H0 +bulan
+2018,kum_14h_mm_ln,0.2242827047681289,LR penuh H0 +bulan
+2019,kum_14h_mm_ln,0.26658469585225486,LR penuh H0 +bulan
+2020,kum_14h_mm_ln,0.42452630532743524,LR penuh H0 +bulan
+2021,kum_14h_mm_ln,0.3073120827753532,LR penuh H0 +bulan
+2022,kum_14h_mm_ln,0.23743561148610293,LR penuh H0 +bulan
+2023,kum_14h_mm_ln,0.2669116780007064,LR penuh H0 +bulan
+2015,kum_30h_mm_ln,0.07415000806558295,LR penuh H0 +bulan
+2016,kum_30h_mm_ln,0.11257216823666093,LR penuh H0 +bulan
+2017,kum_30h_mm_ln,0.028561377537124212,LR penuh H0 +bulan
+2018,kum_30h_mm_ln,0.08682054693646074,LR penuh H0 +bulan
+2019,kum_30h_mm_ln,0.07881085563248842,LR penuh H0 +bulan
+2020,kum_30h_mm_ln,0.19072996484584073,LR penuh H0 +bulan
+2021,kum_30h_mm_ln,0.2511892049531666,LR penuh H0 +bulan
+2022,kum_30h_mm_ln,0.1813787578893475,LR penuh H0 +bulan
+2023,kum_30h_mm_ln,0.40864890698160644,LR penuh H0 +bulan
+2015,bulan_sin,0.3895273810593769,LR penuh H0 +bulan
+2016,bulan_sin,0.4361411986216766,LR penuh H0 +bulan
+2017,bulan_sin,0.4724015114805084,LR penuh H0 +bulan
+2018,bulan_sin,0.44189930191607135,LR penuh H0 +bulan
+2019,bulan_sin,0.3800465849675456,LR penuh H0 +bulan
+2020,bulan_sin,0.3013664203738877,LR penuh H0 +bulan
+2021,bulan_sin,0.2708169321296555,LR penuh H0 +bulan
+2022,bulan_sin,0.2650926281845217,LR penuh H0 +bulan
+2023,bulan_sin,0.05434280827942021,LR penuh H0 +bulan
+2015,bulan_cos,0.28257564277992264,LR penuh H0 +bulan
+2016,bulan_cos,0.3120795481255184,LR penuh H0 +bulan
+2017,bulan_cos,0.3788527843623913,LR penuh H0 +bulan
+2018,bulan_cos,0.3740537049864496,LR penuh H0 +bulan
+2019,bulan_cos,0.2810144466500172,LR penuh H0 +bulan
+2020,bulan_cos,0.20644745077961243,LR penuh H0 +bulan
+2021,bulan_cos,0.16506590009144728,LR penuh H0 +bulan
+2022,bulan_cos,0.27387701731150366,LR penuh H0 +bulan
+2023,bulan_cos,0.22944220699456155,LR penuh H0 +bulan
+2015,hujan_hari_mm_lag1_ln,0.1511553564371221,LR penuh H1
+2016,hujan_hari_mm_lag1_ln,0.05040365441244543,LR penuh H1
+2017,hujan_hari_mm_lag1_ln,-0.0011150633376112752,LR penuh H1
+2018,hujan_hari_mm_lag1_ln,0.0690064662478272,LR penuh H1
+2019,hujan_hari_mm_lag1_ln,0.009811835367539287,LR penuh H1
+2020,hujan_hari_mm_lag1_ln,0.08667494789052044,LR penuh H1
+2021,hujan_hari_mm_lag1_ln,-0.02871819309020403,LR penuh H1
+2022,hujan_hari_mm_lag1_ln,-0.05211436752631298,LR penuh H1
+2023,hujan_hari_mm_lag1_ln,0.1336765419219346,LR penuh H1
+2015,hujan_maks_jam_mm_lag1_ln,0.08280864604194242,LR penuh H1
+2016,hujan_maks_jam_mm_lag1_ln,0.10349281800662825,LR penuh H1
+2017,hujan_maks_jam_mm_lag1_ln,0.09711869517083518,LR penuh H1
+2018,hujan_maks_jam_mm_lag1_ln,0.07377816896931179,LR penuh H1
+2019,hujan_maks_jam_mm_lag1_ln,0.10469619965225048,LR penuh H1
+2020,hujan_maks_jam_mm_lag1_ln,0.08020502558925695,LR penuh H1
+2021,hujan_maks_jam_mm_lag1_ln,0.1450062601402863,LR penuh H1
+2022,hujan_maks_jam_mm_lag1_ln,0.16935963202043375,LR penuh H1
+2023,hujan_maks_jam_mm_lag1_ln,0.03723723450167693,LR penuh H1
+2015,jam_berhujan_lag1_ln,0.27652552601556685,LR penuh H1
+2016,jam_berhujan_lag1_ln,0.11312458223225175,LR penuh H1
+2017,jam_berhujan_lag1_ln,0.18126439702553732,LR penuh H1
+2018,jam_berhujan_lag1_ln,0.16789563197160232,LR penuh H1
+2019,jam_berhujan_lag1_ln,0.17546347615914523,LR penuh H1
+2020,jam_berhujan_lag1_ln,0.16942812849005096,LR penuh H1
+2021,jam_berhujan_lag1_ln,0.14881811625068814,LR penuh H1
+2022,jam_berhujan_lag1_ln,0.17755089001650154,LR penuh H1
+2023,jam_berhujan_lag1_ln,0.18687341454714446,LR penuh H1
+2015,kum_2h_mm_lag1_ln,-0.055812492621850604,LR penuh H1
+2016,kum_2h_mm_lag1_ln,0.06454244922113085,LR penuh H1
+2017,kum_2h_mm_lag1_ln,0.06041317514781492,LR penuh H1
+2018,kum_2h_mm_lag1_ln,0.03126547907925353,LR penuh H1
+2019,kum_2h_mm_lag1_ln,0.06385659299157224,LR penuh H1
+2020,kum_2h_mm_lag1_ln,0.09940726600540402,LR penuh H1
+2021,kum_2h_mm_lag1_ln,0.216118439182035,LR penuh H1
+2022,kum_2h_mm_lag1_ln,0.10190057883901661,LR penuh H1
+2023,kum_2h_mm_lag1_ln,0.12124086527339789,LR penuh H1
+2015,kum_3h_mm_lag1_ln,0.2592435742027218,LR penuh H1
+2016,kum_3h_mm_lag1_ln,0.3255879396811984,LR penuh H1
+2017,kum_3h_mm_lag1_ln,0.3224670823512071,LR penuh H1
+2018,kum_3h_mm_lag1_ln,0.297944989514827,LR penuh H1
+2019,kum_3h_mm_lag1_ln,0.4143534141647064,LR penuh H1
+2020,kum_3h_mm_lag1_ln,0.2808605084714553,LR penuh H1
+2021,kum_3h_mm_lag1_ln,0.2731104579379921,LR penuh H1
+2022,kum_3h_mm_lag1_ln,0.14155992120035782,LR penuh H1
+2023,kum_3h_mm_lag1_ln,0.11683685527766555,LR penuh H1
+2015,kum_5h_mm_lag1_ln,0.25061364338303266,LR penuh H1
+2016,kum_5h_mm_lag1_ln,0.39774024764370947,LR penuh H1
+2017,kum_5h_mm_lag1_ln,0.3143477148076868,LR penuh H1
+2018,kum_5h_mm_lag1_ln,0.2281878009561473,LR penuh H1
+2019,kum_5h_mm_lag1_ln,0.17501483894404185,LR penuh H1
+2020,kum_5h_mm_lag1_ln,0.030924057086092947,LR penuh H1
+2021,kum_5h_mm_lag1_ln,-0.0556955283611565,LR penuh H1
+2022,kum_5h_mm_lag1_ln,0.11177660933640934,LR penuh H1
+2023,kum_5h_mm_lag1_ln,0.11338847330902666,LR penuh H1
+2015,kum_7h_mm_lag1_ln,0.2515590051495307,LR penuh H1
+2016,kum_7h_mm_lag1_ln,0.29803510516997433,LR penuh H1
+2017,kum_7h_mm_lag1_ln,0.25561295274834284,LR penuh H1
+2018,kum_7h_mm_lag1_ln,0.3238039502263503,LR penuh H1
+2019,kum_7h_mm_lag1_ln,0.3383536768241905,LR penuh H1
+2020,kum_7h_mm_lag1_ln,0.20745832898271957,LR penuh H1
+2021,kum_7h_mm_lag1_ln,0.092598197301463,LR penuh H1
+2022,kum_7h_mm_lag1_ln,0.21145587167691943,LR penuh H1
+2023,kum_7h_mm_lag1_ln,0.2612032095810305,LR penuh H1
+2015,kum_14h_mm_lag1_ln,0.3121705729330809,LR penuh H1
+2016,kum_14h_mm_lag1_ln,0.3050507601134542,LR penuh H1
+2017,kum_14h_mm_lag1_ln,0.2945221455453284,LR penuh H1
+2018,kum_14h_mm_lag1_ln,0.17628170558178272,LR penuh H1
+2019,kum_14h_mm_lag1_ln,0.19129580496538642,LR penuh H1
+2020,kum_14h_mm_lag1_ln,0.4575276845096669,LR penuh H1
+2021,kum_14h_mm_lag1_ln,0.3416820130530287,LR penuh H1
+2022,kum_14h_mm_lag1_ln,0.3470204200385735,LR penuh H1
+2023,kum_14h_mm_lag1_ln,0.23678280387198453,LR penuh H1
+2015,kum_30h_mm_lag1_ln,0.39022427924731967,LR penuh H1
+2016,kum_30h_mm_lag1_ln,0.47792540059087424,LR penuh H1
+2017,kum_30h_mm_lag1_ln,0.3894017909817754,LR penuh H1
+2018,kum_30h_mm_lag1_ln,0.42004155098777257,LR penuh H1
+2019,kum_30h_mm_lag1_ln,0.3536668359970725,LR penuh H1
+2020,kum_30h_mm_lag1_ln,0.45149274649670357,LR penuh H1
+2021,kum_30h_mm_lag1_ln,0.5834144278873934,LR penuh H1
+2022,kum_30h_mm_lag1_ln,0.543410520814346,LR penuh H1
+2023,kum_30h_mm_lag1_ln,0.5839585952710319,LR penuh H1
+2015,hujan_hari_mm_lag1_ln,0.0801331325746466,LR penuh H1 +bulan
+2016,hujan_hari_mm_lag1_ln,0.028925693686324118,LR penuh H1 +bulan
+2017,hujan_hari_mm_lag1_ln,-0.0146795786857086,LR penuh H1 +bulan
+2018,hujan_hari_mm_lag1_ln,-0.013144528538588437,LR penuh H1 +bulan
+2019,hujan_hari_mm_lag1_ln,-0.06149719849539572,LR penuh H1 +bulan
+2020,hujan_hari_mm_lag1_ln,-0.0226983295513735,LR penuh H1 +bulan
+2021,hujan_hari_mm_lag1_ln,-0.09339034649193863,LR penuh H1 +bulan
+2022,hujan_hari_mm_lag1_ln,-0.07214199615790104,LR penuh H1 +bulan
+2023,hujan_hari_mm_lag1_ln,0.11925654049156592,LR penuh H1 +bulan
+2015,hujan_maks_jam_mm_lag1_ln,0.07378003169882973,LR penuh H1 +bulan
+2016,hujan_maks_jam_mm_lag1_ln,0.09858310976855253,LR penuh H1 +bulan
+2017,hujan_maks_jam_mm_lag1_ln,0.10098019939684431,LR penuh H1 +bulan
+2018,hujan_maks_jam_mm_lag1_ln,0.07380224783424566,LR penuh H1 +bulan
+2019,hujan_maks_jam_mm_lag1_ln,0.11227423723517342,LR penuh H1 +bulan
+2020,hujan_maks_jam_mm_lag1_ln,0.0878783178293983,LR penuh H1 +bulan
+2021,hujan_maks_jam_mm_lag1_ln,0.12439797332209845,LR penuh H1 +bulan
+2022,hujan_maks_jam_mm_lag1_ln,0.1876154936118663,LR penuh H1 +bulan
+2023,hujan_maks_jam_mm_lag1_ln,0.06249954216830895,LR penuh H1 +bulan
+2015,jam_berhujan_lag1_ln,0.24589250846930008,LR penuh H1 +bulan
+2016,jam_berhujan_lag1_ln,0.08087960101551137,LR penuh H1 +bulan
+2017,jam_berhujan_lag1_ln,0.13082633066579186,LR penuh H1 +bulan
+2018,jam_berhujan_lag1_ln,0.1929920568158559,LR penuh H1 +bulan
+2019,jam_berhujan_lag1_ln,0.2527892924679561,LR penuh H1 +bulan
+2020,jam_berhujan_lag1_ln,0.24681122985777762,LR penuh H1 +bulan
+2021,jam_berhujan_lag1_ln,0.241839503815189,LR penuh H1 +bulan
+2022,jam_berhujan_lag1_ln,0.15530336344673235,LR penuh H1 +bulan
+2023,jam_berhujan_lag1_ln,0.15476229232316055,LR penuh H1 +bulan
+2015,kum_2h_mm_lag1_ln,0.0038666763634965327,LR penuh H1 +bulan
+2016,kum_2h_mm_lag1_ln,0.09743472372517127,LR penuh H1 +bulan
+2017,kum_2h_mm_lag1_ln,0.08774680181323966,LR penuh H1 +bulan
+2018,kum_2h_mm_lag1_ln,0.05398178466582884,LR penuh H1 +bulan
+2019,kum_2h_mm_lag1_ln,0.03962637677624266,LR penuh H1 +bulan
+2020,kum_2h_mm_lag1_ln,0.06981740324053243,LR penuh H1 +bulan
+2021,kum_2h_mm_lag1_ln,0.1507315485776674,LR penuh H1 +bulan
+2022,kum_2h_mm_lag1_ln,0.11008614312310522,LR penuh H1 +bulan
+2023,kum_2h_mm_lag1_ln,0.14237019969149634,LR penuh H1 +bulan
+2015,kum_3h_mm_lag1_ln,0.2812454981131772,LR penuh H1 +bulan
+2016,kum_3h_mm_lag1_ln,0.33900454351904885,LR penuh H1 +bulan
+2017,kum_3h_mm_lag1_ln,0.3319384852896128,LR penuh H1 +bulan
+2018,kum_3h_mm_lag1_ln,0.29233011594543146,LR penuh H1 +bulan
+2019,kum_3h_mm_lag1_ln,0.3178411355016019,LR penuh H1 +bulan
+2020,kum_3h_mm_lag1_ln,0.26420141128942487,LR penuh H1 +bulan
+2021,kum_3h_mm_lag1_ln,0.25753484690174533,LR penuh H1 +bulan
+2022,kum_3h_mm_lag1_ln,0.16477494468932133,LR penuh H1 +bulan
+2023,kum_3h_mm_lag1_ln,0.14441428603964826,LR penuh H1 +bulan
+2015,kum_5h_mm_lag1_ln,0.2900932396652191,LR penuh H1 +bulan
+2016,kum_5h_mm_lag1_ln,0.3972402623488275,LR penuh H1 +bulan
+2017,kum_5h_mm_lag1_ln,0.32252107819507003,LR penuh H1 +bulan
+2018,kum_5h_mm_lag1_ln,0.27661101447388564,LR penuh H1 +bulan
+2019,kum_5h_mm_lag1_ln,0.21711665335381197,LR penuh H1 +bulan
+2020,kum_5h_mm_lag1_ln,0.1306711896405181,LR penuh H1 +bulan
+2021,kum_5h_mm_lag1_ln,0.05819504077076801,LR penuh H1 +bulan
+2022,kum_5h_mm_lag1_ln,0.13966660275494763,LR penuh H1 +bulan
+2023,kum_5h_mm_lag1_ln,0.13139096389177554,LR penuh H1 +bulan
+2015,kum_7h_mm_lag1_ln,0.2717468161785205,LR penuh H1 +bulan
+2016,kum_7h_mm_lag1_ln,0.2861643747595236,LR penuh H1 +bulan
+2017,kum_7h_mm_lag1_ln,0.24752204194636532,LR penuh H1 +bulan
+2018,kum_7h_mm_lag1_ln,0.3372216825309612,LR penuh H1 +bulan
+2019,kum_7h_mm_lag1_ln,0.3475689530924151,LR penuh H1 +bulan
+2020,kum_7h_mm_lag1_ln,0.2648617398575672,LR penuh H1 +bulan
+2021,kum_7h_mm_lag1_ln,0.1806579725160298,LR penuh H1 +bulan
+2022,kum_7h_mm_lag1_ln,0.20371562546908742,LR penuh H1 +bulan
+2023,kum_7h_mm_lag1_ln,0.23961444628028547,LR penuh H1 +bulan
+2015,kum_14h_mm_lag1_ln,0.2319669474918367,LR penuh H1 +bulan
+2016,kum_14h_mm_lag1_ln,0.1925223670524344,LR penuh H1 +bulan
+2017,kum_14h_mm_lag1_ln,0.18134641176116043,LR penuh H1 +bulan
+2018,kum_14h_mm_lag1_ln,0.14956809851035216,LR penuh H1 +bulan
+2019,kum_14h_mm_lag1_ln,0.22125149413781386,LR penuh H1 +bulan
+2020,kum_14h_mm_lag1_ln,0.38395018665791647,LR penuh H1 +bulan
+2021,kum_14h_mm_lag1_ln,0.2858073997666799,LR penuh H1 +bulan
+2022,kum_14h_mm_lag1_ln,0.22394079576106612,LR penuh H1 +bulan
+2023,kum_14h_mm_lag1_ln,0.148085381673745,LR penuh H1 +bulan
+2015,kum_30h_mm_lag1_ln,0.0885351003729451,LR penuh H1 +bulan
+2016,kum_30h_mm_lag1_ln,0.1480719633326552,LR penuh H1 +bulan
+2017,kum_30h_mm_lag1_ln,0.06099387426187357,LR penuh H1 +bulan
+2018,kum_30h_mm_lag1_ln,0.10949025325906975,LR penuh H1 +bulan
+2019,kum_30h_mm_lag1_ln,0.16353409348674103,LR penuh H1 +bulan
+2020,kum_30h_mm_lag1_ln,0.19979271617083008,LR penuh H1 +bulan
+2021,kum_30h_mm_lag1_ln,0.29424055483241446,LR penuh H1 +bulan
+2022,kum_30h_mm_lag1_ln,0.26723483321362435,LR penuh H1 +bulan
+2023,kum_30h_mm_lag1_ln,0.4468093198570388,LR penuh H1 +bulan
+2015,bulan_sin,0.39207093585287783,LR penuh H1 +bulan
+2016,bulan_sin,0.41901619840173965,LR penuh H1 +bulan
+2017,bulan_sin,0.46899523741652255,LR penuh H1 +bulan
+2018,bulan_sin,0.45170352084844695,LR penuh H1 +bulan
+2019,bulan_sin,0.3270244568626023,LR penuh H1 +bulan
+2020,bulan_sin,0.3496665179396821,LR penuh H1 +bulan
+2021,bulan_sin,0.32520356399229955,LR penuh H1 +bulan
+2022,bulan_sin,0.310450161302514,LR penuh H1 +bulan
+2023,bulan_sin,0.10628908660419108,LR penuh H1 +bulan
+2015,bulan_cos,0.30603553323111354,LR penuh H1 +bulan
+2016,bulan_cos,0.3263274746243455,LR penuh H1 +bulan
+2017,bulan_cos,0.39580158699908463,LR penuh H1 +bulan
+2018,bulan_cos,0.40343491202789883,LR penuh H1 +bulan
+2019,bulan_cos,0.29155528771511274,LR penuh H1 +bulan
+2020,bulan_cos,0.26664072324752497,LR penuh H1 +bulan
+2021,bulan_cos,0.23108480908549972,LR penuh H1 +bulan
+2022,bulan_cos,0.35525044761801855,LR penuh H1 +bulan
+2023,bulan_cos,0.290027206196038,LR penuh H1 +bulan

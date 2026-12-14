@@ -1,0 +1,1 @@
+karena masih ada indeks risiko, insight, dashboard, ringkasan PDF, dan video demo.

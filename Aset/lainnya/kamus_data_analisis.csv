@@ -1,0 +1,25 @@
+﻿kolom,deskripsi,satuan,sumber
+wilayah,Nama kabupaten/kota (huruf kapital),teks,BNPB
+tanggal,Tanggal pengamatan (WIB),tanggal,Gabungan
+label_utama,1 bila tercatat banjir atau tanah longsor pada wilayah dan tanggal tersebut,0 atau 1,BNPB
+label_banjir,1 bila tercatat banjir,0 atau 1,BNPB
+label_longsor,1 bila tercatat tanah longsor,0 atau 1,BNPB
+label_cuaca_ekstrem,1 bila tercatat cuaca ekstrem (hanya analisis sensitivitas),0 atau 1,BNPB
+hujan_hari_mm,Total hujan 24 jam pada titik wilayah,mm,ERA5 via Open-Meteo
+hujan_maks_jam_mm,Hujan per jam tertinggi pada hari tersebut,mm per jam,ERA5 via Open-Meteo
+jam_berhujan,"Jumlah jam dengan hujan sekurangnya 0,1 mm",jam,ERA5 via Open-Meteo
+kum_2h_mm,Hujan kumulatif 2 hari yang berakhir pada hari tersebut,mm,ERA5 via Open-Meteo
+kum_3h_mm,Hujan kumulatif 3 hari yang berakhir pada hari tersebut,mm,ERA5 via Open-Meteo
+kum_5h_mm,Hujan kumulatif 5 hari yang berakhir pada hari tersebut,mm,ERA5 via Open-Meteo
+kum_7h_mm,Hujan kumulatif 7 hari yang berakhir pada hari tersebut,mm,ERA5 via Open-Meteo
+kum_14h_mm,Hujan kumulatif 14 hari yang berakhir pada hari tersebut,mm,ERA5 via Open-Meteo
+kum_30h_mm,Hujan kumulatif 30 hari yang berakhir pada hari tersebut,mm,ERA5 via Open-Meteo
+bulan,Bulan pada tanggal pengamatan,1 sampai 12,Turunan
+tahun,Tahun pada tanggal pengamatan,tahun,Turunan
+hujan_lebat,True bila hujan harian sekurangnya 40 mm (hanya uji pelaporan),boolean,Turunan
+zona_id,Zona hujan tempat wilayah dimasukkan untuk penaksiran ambang,teks,Turunan (zona_hujan.csv)
+jenis_zona,Mandiri (memenuhi G1) atau gabungan,teks,Turunan
+periode_utama,True bila tanggal berada pada periode analisis utama,boolean,Turunan
+sensitivitas_s1,True pada periode utama tanpa 2016 dan 2017,boolean,Turunan
+sensitivitas_s2,True pada periode utama sejak 2019,boolean,Turunan
+bagian,"Pembagian data: latih, uji, atau luar_periode",teks,Turunan

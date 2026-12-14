@@ -1,0 +1,37 @@
+# Lingkungan virtual
+z_festexpo2_venv/
+.venv/
+venv/
+env/
+
+# Rahasia dan kredensial
+Rahasia/
+.env
+.env.*
+secrets.toml
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python dan Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# Berkas sistem dan editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Sementara
+*.log
+tmp/
+temp/
+~$*
+
+# Dataset
+Data/Mentah/geoportal_bulanan/
+Data/Mentah/open_meteo/
