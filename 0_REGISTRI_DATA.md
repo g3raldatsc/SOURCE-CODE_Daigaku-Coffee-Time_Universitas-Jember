@@ -1,31 +1,40 @@
-Dear, Dewan Juri dan Pengoreksi.
+# 0_REGISTRI_DATA
 
-Drive ini adalah tempat untuk melihat dewan juri melihat dan mengakses data/dataset yang kami gunakan selama mengerjakan proyek penelitian ini.
+Dear Dewan Juri dan Pengoreksi,
 
-Metode pengumpulan data/dataset pada drive ini yang kami gunakan, dapat dilihat pada proses '2_data_collecting.ipynb' pada tautan GitHub yang telah kami lampirkan pada form pengumpulan.
+File ini adalah **ringkasan dataset** yang kami gunakan dalam proyek ini. Rincian setiap sumber (tautan akses/unduh, periode, jumlah data, variabel utama, dan kegunaannya) ada di file **1_SUMBER_DATA**.
 
-Drive ini berisi 4 folder dataset yang meliputi:
+Metode pengumpulan dapat diverifikasi pada notebook `2_data_collecting.ipynb` dan proses pembersihannya pada `3_data_preparation.ipynb` di GitHub kami:
+https://github.com/g3raldatsc/SOURCE-CODE_Daigaku-Coffee-Time_Universitas-Jember
 
-1. 'Dataset Lampung, Penduduk, dan Sebagainya' => Folder yang berisi dataset:
-    1. 'bnpb_lampung_ekstrak_2010_2026.csv' : merupakan dataset yang berisi data bencana yang terjadi di tiap kabupaten/kota provinsi Lampung dari tahun 2010 s.d. 2026.
-    2. 'jumlah-kejadian-bencana-menurut-kabupaten-tahun-2010-2024.xlsx' : merupakan dataset yang berisi data jumlah kejadian bencana di tiap kabupaten/kota yang ada di Indonesia.
-    3. 'wilayah_lampung_osm.geojson' : merupakan dataset yang berisi ...
-    4. 'wilayah_lampung_titik.csv' : merupakan dataset yang berisi titik keberadaan wilayah lampung di tiap kabupaten/kota.
-    5. 'data_pertumbuhan_penduduk_distribusi_kepadatan_dll.xlsx' : dataset yang berisi data Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Kabupaten/Kota di Provinsi Lampung pada tahun 2026.
-    6. 'persentase_penduduk_miskin_lampung.xlsx' : dataset yang berisi data Persentase Penduduk Miskin (persen) menurut Kabupaten/Kota di Provinsi Lampung pada tahun 2026.
+Drive ini berisi 5 folder:
 
-2. 'geopertal_bulanan' => Folder yang berisi kumpulan data ...
+### 1. Dataset Lampung, Penduduk, dan Sebagainya
+| Berkas | Isi |
+|---|---|
+| `bnpb_lampung_ekstrak_2010_2026.csv` | Ekstrak 821 catatan kejadian bencana di 15 kabupaten/kota Lampung (Jan 2010 – Des 2026) dari Geoportal BNPB. Kolom identitas penginput dan narasi sudah dikeluarkan. |
+| `jumlah-kejadian-bencana-menurut-kabupaten-tahun-2010-2024.xlsx` | Rekap resmi BNPB: jumlah kejadian bencana per kabupaten/kota se-Indonesia per tahun, 2010–2024. Dipakai untuk triangulasi data geoportal. |
+| `wilayah_lampung_osm.geojson` | Poligon batas administratif 15 kabupaten/kota Lampung (OpenStreetMap, disederhanakan) untuk peta dashboard. |
+| `wilayah_lampung_titik.csv` | Titik koordinat (lintang, bujur) 15 kabupaten/kota, dipakai sebagai titik penarikan data hujan. |
+| `data_pertumbuhan_penduduk_distribusi_kepadatan_dll.xlsx` | BPS: penduduk, laju pertumbuhan, distribusi persentase, kepadatan, dan rasio jenis kelamin per kabupaten/kota (tabel tahun 2026). |
+| `persentase_penduduk_miskin_lampung.xlsx` | BPS: persentase penduduk miskin per kabupaten/kota (tabel tahun 2026). |
 
-3. 'open_meteo' => Folder yang berisi kumpulan data ...
+### 2. geoportal_bulanan
+204 file JSON bulanan (`bnpb_YYYY_MM.json`, Jan 2010 – Des 2026): data mentah kejadian bencana seluruh Indonesia dari Geoportal BNPB, disimpan apa adanya (53.829 baris, 99 kolom).
 
-4. 'prakiraan_arsip' => Folder yang berisi kumpulan data ...
+### 3. open_meteo
+255 file curah hujan per jam (15 wilayah × 17 tahun; 1 Jan 2010 – 4 Des 2026; 2.225.520 baris) dari Open-Meteo Historical Weather API (model ERA5).
 
-5. 'Bersih' => Folder yang berisi kumpulan data yang sudah melalui proses pengolahan (pada file '3_data_preparation.ipynb' di GitHub) dan siap digunakan untuk analisis tuning dan modeling.
+### 4. prakiraan_arsip
+Arsip prakiraan curah hujan harian hingga 16 hari ke depan dari Open-Meteo Forecast API, yang digunakan untuk peringatan dini pada dashboard.
 
-Akhir paragraf,
+### 5. Bersih
+Data hasil pengolahan `3_data_preparation.ipynb`, siap untuk EDA, modeling, dan dashboard:
+- `kejadian_lampung_bersih.csv`: kejadian Lampung setelah pembersihan dan deduplikasi (818 baris)
+- `zona_hujan.csv`: pemetaan 15 kabupaten/kota ke 11 zona hujan
+- `bps_wilayah_bersih.csv`: data BPS 15 kabupaten/kota yang sudah digabung
+- `panel_analisis.csv.gz`: tabel analisis wilayah-hari (92.730 baris, 24 kolom)
 
-file 0_REGISTRI_DATA.md digunakan sebagai penjelasan ringkasan terkait dataset-dataset yang kami gunakan selama pengerjaan proyek. Terkait metode pengumpulan, dapat dicek dan divalidasi pada notebook khusus selama pengerjaan, yaitu '2_data_collecting.ipynb' di GitHub. Pencantuman sumber dataset dan akses sudah dicantumkan secara jelas, dapat dicek pada file 1_SUMBER_DATA di GitHub maupun Drive ini.
-
-Atas perhatiaannya, terima kasih.
+Terima kasih atas perhatiannya.
 
 ~ Daigaku Coffee Time
