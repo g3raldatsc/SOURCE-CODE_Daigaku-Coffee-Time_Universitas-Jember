@@ -1,4 +1,4 @@
-# Sistem Peringatan Dini Banjir dan Tanah Longsor Provinsi Lampung Berbasis Ambang Curah Hujan
+# L-FEWS: Sistem Peringatan Dini Banjir dan Tanah Longsor Provinsi Lampung Berbasis Ambang Curah Hujan
 
 
 Terima kasih atas perhatiannya :3
