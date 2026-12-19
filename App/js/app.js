@@ -26,11 +26,12 @@ const PG = {
   peringatan: "Peringatan Dini",
   pola: "Pola Kejadian",
   risiko: "Ambang dan Risiko",
+  simulator: "Simulator",
+  kinerja: "Kinerja Uji",
   insight: "Insight",
   tentang: "Tentang",
 };
-const fm = (n, d = 0) =>
-  n.toLocaleString("id-ID", { minimumFractionDigits: d, maximumFractionDigits: d });
+const fm = (n, d = 0) => n.toLocaleString("id-ID", { minimumFractionDigits: d, maximumFractionDigits: d });
 const nm = (s) => s.toLowerCase().replace(/(^|\s)\w/g, (c) => c.toUpperCase());
 const lvl = (w, m) => (m >= w.a ? 3 : m >= w.s ? 2 : m >= w.w ? 1 : 0);
 const dt = (t, o) => new Date(t + "T00:00:00").toLocaleDateString("id-ID", o);
@@ -94,10 +95,7 @@ function mk(el, info, click) {
       s += `<path data-n="${w.n}" fill-rule="evenodd" d="${P(f)
         .map((p) =>
           p
-            .map(
-              (r) =>
-                "M" + r.map((q) => X(q[0]).toFixed(1) + "," + Y(q[1]).toFixed(1)).join("L") + "Z",
-            )
+            .map((r) => "M" + r.map((q) => X(q[0]).toFixed(1) + "," + Y(q[1]).toFixed(1)).join("L") + "Z")
             .join(""),
         )
         .join("")}"/>`;
@@ -169,9 +167,7 @@ function upd() {
     bm = +T[day].slice(5, 7) - 1;
   if (!sel) sel = L[0].w.n;
   $("#k").innerHTML =
-    [3, 2, 1, 0]
-      .map((l) => tile(LV[l][1], LV[l][2], LV[l][0].toUpperCase(), c[l], "wilayah"))
-      .join("") +
+    [3, 2, 1, 0].map((l) => tile(LV[l][1], LV[l][2], LV[l][0].toUpperCase(), c[l], "wilayah")).join("") +
     tile(
       "#0f3b32",
       "#fff",
@@ -190,10 +186,14 @@ function upd() {
         `<button class="chip${fl == x[0] ? " on" : ""}" data-f="${x[0]}" style="--c:${x[3]}"><i></i>${x[1]} ${x[2]}</button>`,
     )
     .join("");
-  $("#tl").innerHTML =
-    `<div class="tl">${T.map((t, d) => `<div class="tc${d == day ? " on" : ""}${d > 2 ? " ind" : ""}" data-d="${d}" title="${dt(t, { day: "numeric", month: "long" })}: ${[3, 2, 1, 0].map((l) => LV[l][0] + " " + C[d][l]).join(", ")}">
+  $("#tl").innerHTML = `<div class="tl">${T.map(
+    (
+      t,
+      d,
+    ) => `<div class="tc${d == day ? " on" : ""}${d > 2 ? " ind" : ""}" data-d="${d}" title="${dt(t, { day: "numeric", month: "long" })}: ${[3, 2, 1, 0].map((l) => LV[l][0] + " " + C[d][l]).join(", ")}">
       <div class="st">${[0, 1, 2, 3].map((l) => `<i style="flex:${C[d][l]};background:${LV[l][1]}"></i>`).join("")}</div>
-      <span>${dt(t, { day: "numeric" })}</span><small>${dt(t, { month: "short" })}</small></div>`).join("")}</div>
+      <span>${dt(t, { day: "numeric" })}</span><small>${dt(t, { month: "short" })}</small></div>`,
+  ).join("")}</div>
       <div class="tg"><span style="flex:3">Terkalibrasi</span><span style="flex:13">Indikatif</span></div>
       <p class="cap">Setiap kolom = 15 wilayah. Klik tanggal untuk memperbarui peta.</p>`;
   $("#rk").innerHTML =
@@ -211,8 +211,7 @@ function upd() {
     vals = T.map((_, d) => mm(si, d)),
     M = Math.max(w.a * 1.1, ...vals),
     l = lvl(w, vals[day]);
-  $("#dt").innerHTML =
-    `<div class="ch"><h3>Detail Wilayah</h3>
+  $("#dt").innerHTML = `<div class="ch"><h3>Detail Wilayah</h3>
       <span class="u">${dt(T[day], { weekday: "long", day: "numeric", month: "long" })}</span></div>
       <div class="dh"><b>${nm(w.n)}</b><span><em style="color:${LV[l][1]}">${fm(vals[day], 1)}</em> mm/hari - ${LV[l][0]}</span></div>
  <div class="th3">${[1, 2, 3].map((k) => `<span><i style="background:${LV[k][1]}"></i>${LV[k][0]} mulai ${fm([0, w.w, w.s, w.a][k], 1)} mm/hari</span>`).join("")}</div>
@@ -257,10 +256,14 @@ function bPola() {
  <section class="card fx"><div class="ch"><h3>Sebaran Wilayah</h3><span class="u">hari kejadian</span></div><div class="map" id="m"></div><div class="gr"><span>Sedikit</span><i></i><span>Banyak</span></div></section></div>
  <div class="g4"><section class="card fx"><div class="ch"><h3>Pola Bulanan</h3><span class="u">hari kejadian per bulan</span></div>${vb(D.bln.map((v, i) => [BL[i].slice(0, 3), v]))}</section>
  <section class="card fx"><div class="ch"><h3>Peringkat Wilayah</h3>
-   <span class="u">hari kejadian</span></div>${hr.map((w) => `<div class="hb">
+   <span class="u">hari kejadian</span></div>${hr
+     .map(
+       (w) => `<div class="hb">
      <span>${nm(w.n)}</span>
      <div><i style="width:${(w.hr / m) * 100}%"></i></div>
-   <b>${w.hr}</b></div>`).join("")}</section>
+   <b>${w.hr}</b></div>`,
+     )
+     .join("")}</section>
    </div>`;
   runCu();
   mk($("#m"), (w) => `<b>${nm(w.n)}</b><br>${w.hr} hari kejadian`)((w) => ramp(w.hr / m));
@@ -290,11 +293,13 @@ function bRisiko() {
    <span class="u">mm/hari</span></div>
    <div class="sc"><table><thead><tr><th>Wilayah</th><th class="r">Waspada</th><th class="r">Siaga</th><th class="r">Awas</th></tr>
    </thead>
-   <tbody>${R.map((w) => `<tr>
+   <tbody>${R.map(
+     (w) => `<tr>
      <td>${nm(w.n)}</td>
      <td class="r n" style="color:#b58f00">${fm(w.w, 1)}</td>
      <td class="r n" style="color:#d06f0a">${fm(w.s, 1)}</td>
-     <td class="r n" style="color:#d0261c">${fm(w.a, 1)}</td></tr>`).join("")}</tbody>
+     <td class="r n" style="color:#d0261c">${fm(w.a, 1)}</td></tr>`,
+   ).join("")}</tbody>
    </table>
    </div>
    </section>
@@ -303,7 +308,8 @@ function bRisiko() {
    </div>
    <div class="sc"><table><thead><tr><th>Peringkat</th><th>Wilayah</th><th>Indeks (0 - 1)</th><th>Selang peringkat</th><th>Kelas</th><th>Stabil</th><th class="r">Penduduk (jiwa)</th><th class="r">Penduduk miskin (%)</th></tr>
    </thead>
-   <tbody>${R.map((w) => `<tr>
+   <tbody>${R.map(
+     (w) => `<tr>
      <td class="n">${w.rk}</td>
      <td>${nm(w.n)}</td>
      <td><i class="bar" style="width:${w.idx * 80}px"></i>${fm(w.idx, 2)}</td>
@@ -312,7 +318,8 @@ function bRisiko() {
      <span class="tag${w.kelas == "Tinggi" ? " t" : ""}">${w.kelas}</span></td>
      <td>${w.stabil ? "Ya" : "Tidak"}</td>
      <td class="r n">${fm(w.pend)}</td>
-     <td class="r n">${fm(w.mis, 2)}</td></tr>`).join("")}</tbody>
+     <td class="r n">${fm(w.mis, 2)}</td></tr>`,
+   ).join("")}</tbody>
    </table>
    </div>
    </section>`;
@@ -377,13 +384,7 @@ const SRC = [
     "Curah hujan historis",
     "https://open-meteo.com/en/docs/historical-weather-api",
   ],
-  [
-    "Forecast API",
-    "Open-Meteo",
-    "16 hari ke depan",
-    "Prakiraan langsung",
-    "https://open-meteo.com/en/docs",
-  ],
+  ["Forecast API", "Open-Meteo", "16 hari ke depan", "Prakiraan langsung", "https://open-meteo.com/en/docs"],
   [
     "Batas wilayah administratif",
     "OpenStreetMap",
@@ -392,31 +393,242 @@ const SRC = [
     "https://www.openstreetmap.org/copyright",
   ],
 ];
-function bTentang() {
-  V.innerHTML = `<section class="card fx"><div class="ch"><h3>Sumber Data</h3>
+const BULAN_BASAH = [11, 12, 1, 2, 3];
+const fmn = (v, d = 1) => (v === null || v === undefined ? "-" : fm(v, d));
+const persen = (v, d = 1) => (v === null || v === undefined ? "-" : fm(v * 100, d));
+const selang = (a, b, d = 1, skala = 1) =>
+  `${fmn(a === null ? a : a * skala, d)} - ${fmn(b === null ? b : b * skala, d)}`;
+const labelKelas = (r) =>
+  r.batas_atas_mm === null ? `${r.batas_bawah_mm}+` : `${r.batas_bawah_mm} - ${r.batas_atas_mm}`;
+const stat = (c, t, l, v, u) =>
+  `<div class="kp" style="--c:${c};--t:${t}"><small>${l}</small><b>${v}</b><span>${u}</span></div>`;
+const chipStatus = (l) =>
+  `<span class="stc" style="background:${LV[l][1]};color:${LV[l][2]}">${LV[l][0]}</span>`;
+
+function bSim() {
+  V.innerHTML = `<div class="kpis fx" id="sk"></div>
+    <div class="g2">
+      <section class="card fx">
+        <div class="ch"><h3>Peta Status Simulasi</h3><div class="lg">${LV.map((x) => `<span><i style="background:${x[1]}"></i>${x[0]}</span>`).join("")}</div></div>
+        <div class="map" id="m"></div>
+      </section>
+      <div>
+        <section class="card fx">
+          <div class="ch"><h3>Atur Simulasi</h3></div>
+          <div class="sl">
+            <div class="big"><em id="sv">0</em> mm/hari</div>
+            <input type="range" id="sr" min="0" max="120" step="0.5" value="25" />
+            <label>Bulan <select id="sb">${BL.map((b, i) => `<option value="${i}">${b}</option>`).join("")}</select></label>
+          </div>
+        </section>
+        <section class="card fx">
+          <div class="ch"><h3>Frekuensi Kejadian Historis</h3><span class="u">% wilayah-hari berkejadian</span></div>
+          <div id="sc"></div>
+        </section>
+      </div>
     </div>
-    <div class="sc"><table><thead><tr><th>Data</th><th>Penyedia</th><th>Periode</th><th>Kegunaan</th><th>Tautan</th></tr>
-    </thead>
-    <tbody>${SRC.map((s) => `<tr>
-      <td>
-      <b>${s[0]}</b></td>
-      <td>${s[1]}</td>
-      <td>${s[2]}</td>
-      <td>${s[3]}</td>
-      <td><a class="lk" href="${s[4]}" target="_blank" rel="noopener">Buka</a></td></tr>`).join("")}</tbody>
-    </table>
+    <section class="card fx"><div class="ch"><h3>Status per Wilayah</h3></div><div class="sc" id="stb"></div></section>`;
+  $("#sb").value = new Date().getMonth();
+  mp = mk(
+    $("#m"),
+    (w) => `<b>${nm(w.n)}</b><br>${fm(+$("#sr").value, 1)} mm/hari - ${LV[lvl(w, +$("#sr").value)][0]}`,
+  );
+  $("#sr").oninput = updSim;
+  $("#sb").onchange = updSim;
+  updSim();
+}
+
+function updSim() {
+  const mm = +$("#sr").value;
+  const b = +$("#sb").value;
+  const musim = BULAN_BASAH.includes(b + 1) ? "Nov - Mar" : "Apr - Okt";
+  const cnt = [0, 0, 0, 0];
+  W.forEach((w) => cnt[lvl(w, mm)]++);
+  $("#sv").textContent = fm(mm, 1);
+  $("#sk").innerHTML =
+    [3, 2, 1, 0].map((l) => stat(LV[l][1], LV[l][2], LV[l][0].toUpperCase(), cnt[l], "wilayah")).join("") +
+    stat(
+      "#0f3b32",
+      "#fff",
+      "FREKUENSI DASAR " + BL[b].toUpperCase(),
+      fm(S.dasar_bulanan[b], 1),
+      "hari kejadian per 10.000 wilayah-hari",
+    );
+  const kelas = S.kelas_hujan.filter((r) => r.musim == musim);
+  const cur = kelas.find((r) => mm >= r.batas_bawah_mm && (r.batas_atas_mm === null || mm < r.batas_atas_mm));
+  const m = Math.max(...kelas.map((r) => r.persen));
+  $("#sc").innerHTML = `<div class="vb" style="height:170px">${kelas
+    .map(
+      (
+        r,
+      ) => `<div class="c" title="${r.kejadian} kejadian dari ${fm(r.hari)} wilayah-hari (selang 95%: ${fm(r.bawah_persen, 2)} - ${fm(r.atas_persen, 2)}%)">
+        <em>${fm(r.persen, 2)}</em><i class="${r === cur ? "top" : ""}" style="height:${(r.persen / m) * 100}%"></i></div>`,
+    )
+    .join("")}</div>
+    <div class="vl">${kelas.map((r) => `<span>${labelKelas(r)}</span>`).join("")}</div>
+    <p class="cap">Hujan harian (mm/hari), musim ${musim}. Kelas terpilih: ${labelKelas(cur)} mm/hari, ${cur.kejadian} kejadian dari ${fm(cur.hari)} wilayah-hari (selang 95%: ${fm(cur.bawah_persen, 2)} - ${fm(cur.atas_persen, 2)}%).</p>`;
+  const baris = S.alarm_wilayah
+    .map((a) => ({ a, w: W.find((w) => w.n == a.wilayah) }))
+    .map((x) => ({ ...x, l: lvl(x.w, mm) }))
+    .sort((p, q) => q.l - p.l || p.a.wilayah.localeCompare(q.a.wilayah));
+  $("#stb").innerHTML =
+    `<table><thead><tr><th>Wilayah</th><th>Status</th><th class="r">Waspada (mm/hari)</th><th class="r">Siaga (mm/hari)</th><th class="r">Awas (mm/hari)</th><th class="r">Alarm Waspada (hari/tahun)</th></tr></thead><tbody>
+    ${baris
+      .map(
+        (x) =>
+          `<tr><td>${nm(x.a.wilayah)}</td><td>${chipStatus(x.l)}</td><td class="r n">${fm(x.a.waspada_mm, 1)}</td><td class="r n">${fm(x.a.siaga_mm, 1)}</td><td class="r n">${fm(x.a.awas_mm, 1)}</td><td class="r n">${fm(x.a.waspada_hari_per_tahun, 1)}</td></tr>`,
+      )
+      .join("")}</tbody></table>`;
+  mp(
+    (w) => LV[lvl(w, mm)][1],
+    () => 1,
+  );
+}
+
+function garis(tahun, seri, ymaks) {
+  const w = 520,
+    h = 230,
+    l = 36,
+    b = 26,
+    t = 14,
+    r = 14;
+  const X = (i) => l + (i * (w - l - r)) / (tahun.length - 1);
+  const Y = (v) => t + (h - t - b) * (1 - v / ymaks);
+  const kisi = [0, 1, 2, 3].map((i) => (ymaks * i) / 3);
+  return `<svg class="lc" viewBox="0 0 ${w} ${h}">
+    ${kisi.map((v) => `<line x1="${l}" x2="${w - r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e1e7e3"/><text x="${l - 6}" y="${Y(v) + 4}" text-anchor="end">${fm(v, 1)}</text>`).join("")}
+    <line x1="${l}" x2="${w - r}" y1="${Y(1)}" y2="${Y(1)}" stroke="#14231e" stroke-dasharray="4 3"/>
+    ${seri
+      .map(
+        (
+          s,
+        ) => `<polyline class="ln" pathLength="1" style="stroke:${s.c}" points="${s.v.map((v, i) => X(i).toFixed(1) + "," + Y(v).toFixed(1)).join(" ")}"/>
+        ${s.v.map((v, i) => `<circle cx="${X(i).toFixed(1)}" cy="${Y(v).toFixed(1)}" r="4" style="stroke:${s.c}"><title>${s.n} ${tahun[i]}: ${fm(v, 2)}</title></circle>`).join("")}`,
+      )
+      .join("")}
+    ${tahun.map((y, i) => `<text x="${X(i)}" y="${h - 6}" text-anchor="middle">${y}</text>`).join("")}</svg>`;
+}
+
+function bKinerja() {
+  const u = K.era5_uji;
+  const h0 = (t) => u.find((r) => r.konfigurasi == "H0" && r.tingkat == t);
+  const wsp = h0("Waspada");
+  const sg = h0("Siaga");
+  const th = K.era5_tahun.filter((r) => r.konfigurasi == "H0");
+  const kel = ["2024", "2025", "2026", "tanpa 2025", "semua"];
+  const cari = (t, k) => th.find((r) => r.tingkat == t && r.kelompok == k);
+  const mx = Math.max(
+    ...kel.map((k) => Math.max(cari("Waspada", k).recall_atas, cari("Siaga", k).recall_atas)),
+  );
+  const p25 = cari("Waspada", "2025").positif / cari("Waspada", "semua").positif;
+  const bias = K.bias_tahun;
+  const thn = bias.map((r) => r.tahun);
+  const skor = { H0: "Hujan harian", H1: "Hujan kumulatif 3 hari sampai kemarin" };
+  V.innerHTML = `<div class="kpis fx">
+      ${tile("#0f3b32", "#fff", "RECALL WASPADA", wsp.recall * 100, "% hari kejadian tertangkap", 1)}
+      ${tile("#1e7a5c", "#fff", "LIFT WASPADA", wsp.lift, "kali dibanding alarm acak", 2)}
+      ${tile("#26667f", "#fff", "RECALL SIAGA", sg.recall * 100, "% hari kejadian tertangkap", 1)}
+      ${tile("#8a5a2b", "#fff", "PRESISI WASPADA", wsp.presisi * 100, "% alarm bertepatan kejadian", 1)}
     </div>
+    <section class="card fx">
+      <div class="ch"><h3>Kinerja Ambang pada Data Uji</h3><span class="u">${K.meta.uji_awal} sampai ${K.meta.uji_akhir}, ${K.meta.hari_positif_uji} hari kejadian</span></div>
+      <div class="sc"><table><thead><tr><th>Skor</th><th>Tingkat</th><th class="r">Ambang (mm/hari)</th><th class="r">Alarm (% hari)</th><th class="r">Recall (%) dan selang 95%</th><th class="r">Presisi (%)</th><th class="r">Lift dan selang 95%</th></tr></thead><tbody>
+      ${u
+        .map(
+          (r) =>
+            `<tr><td>${skor[r.konfigurasi]}</td><td>${chipStatus(["Normal", "Waspada", "Siaga", "Awas"].indexOf(r.tingkat))}</td><td class="r n">${fm(r.ambang_mm, 1)}</td><td class="r n">${fm(r.alarm_persen, 2)}</td><td class="r n">${persen(r.recall)} (${selang(r.recall_bawah, r.recall_atas, 1, 100)})</td><td class="r n">${persen(r.presisi)}</td><td class="r n">${fmn(r.lift, 2)} (${selang(r.lift_bawah, r.lift_atas, 2)})</td></tr>`,
+        )
+        .join("")}</tbody></table></div>
     </section>
- <div class="g4"><section class="card fx"><div class="ch"><h3>Keterbatasan</h3></div><ul class="lim"><li>Label kejadian berasal dari laporan BNPB; kelengkapan pencatatan berubah antarperiode.</li><li>Hujan historis berupa reanalisis ERA5 pada satu titik per kabupaten/kota, bukan data stasiun.</li><li>Ambang prakiraan dikalibrasi pada data 2022 - 2023; hari ke-4 dan seterusnya indikatif.</li><li>Tingkat siaga menunjukkan frekuensi alarm, bukan risiko yang terbukti bertingkat.</li></ul></section>
- <section class="card fx"><div class="ch"><h3>Atribusi dan Tim</h3>
-   </div>
-   <ul class="lim"><li>Data cuaca oleh Open-Meteo.com (CC BY 4.0).</li>
-   <li>Batas wilayah © OpenStreetMap contributors (ODbL).</li>
-   <li>Data bencana dan kependudukan: BNPB dan BPS, data publik pemerintah.</li>
-   <li>Tim Daigaku Coffee Time, Universitas Jember.</li>
-   </ul>
-   </section>
-   </div>`;
+    <div class="g4">
+      <section class="card fx">
+        <div class="ch"><h3>Recall per Tahun Uji</h3><div class="lg"><span><i style="background:${LV[1][1]}"></i>Waspada</span><span><i style="background:${LV[2][1]}"></i>Siaga</span></div></div>
+        <div class="gp">${kel
+          .map(
+            (k) =>
+              `<div class="gc"><div class="gb">${["Waspada", "Siaga"]
+                .map((t, i) => {
+                  const r = cari(t, k);
+                  return `<div title="${t} ${k}: ${persen(r.recall)}% (selang 95%: ${selang(r.recall_bawah, r.recall_atas, 1, 100)}%)"><em>${persen(r.recall, 0)}</em><i style="height:${(r.recall / mx) * 100}%;background:${LV[i + 1][1]}"></i></div>`;
+                })
+                .join("")}</div></div>`,
+          )
+          .join("")}</div>
+        <div class="vl">${kel.map((k) => `<span>${k}<br><small>${cari("Waspada", k).positif} hari</small></span>`).join("")}</div>
+        <p class="cap">Tahun 2025 memuat ${persen(p25)}% hari kejadian uji.</p>
+      </section>
+      <section class="card fx">
+        <div class="ch"><h3>Bias Prakiraan terhadap ERA5</h3><div class="lg"><span><i style="background:#0f3b32"></i>Hujan rata-rata</span><span><i style="background:${LV[1][1]}"></i>Alarm Waspada</span><span><i style="background:${LV[2][1]}"></i>Alarm Siaga</span></div></div>
+        ${garis(
+          thn,
+          [
+            { n: "Hujan rata-rata", c: "#0f3b32", v: bias.map((r) => r.rasio_rata) },
+            { n: "Alarm Waspada", c: LV[1][1], v: bias.map((r) => r.rasio_alarm_waspada) },
+            { n: "Alarm Siaga", c: LV[2][1], v: bias.map((r) => r.rasio_alarm_siaga) },
+          ],
+          Math.ceil(Math.max(...bias.map((r) => r.rasio_alarm_siaga)) * 1.1),
+        )}
+        <p class="cap">Rasio prakiraan terhadap ERA5; garis putus-putus = 1 (sama dengan ERA5).</p>
+      </section>
+    </div>
+    <section class="card fx">
+      <div class="ch"><h3>Estimasi Operasional Ambang Prakiraan Terkalibrasi</h3><span class="u">per wilayah, pada prakiraan</span></div>
+      <div class="sc"><table><thead><tr><th>Skenario</th><th>Tingkat</th><th class="r">Alarm (% hari)</th><th class="r">Recall (%) dan selang 95%</th><th class="r">Lift</th><th class="r">Lift tanpa kalibrasi</th></tr></thead><tbody>
+      ${K.operasional
+        .map(
+          (r) =>
+            `<tr><td>${r.skenario}</td><td>${chipStatus(["Normal", "Waspada", "Siaga", "Awas"].indexOf(r.tingkat))}</td><td class="r n">${fm(r.alarm_persen, 2)}</td><td class="r n">${persen(r.recall)} (${selang(r.recall_bawah, r.recall_atas, 1, 100)})</td><td class="r n">${fmn(r.lift, 2)}</td><td class="r n">${fmn(r.lift_tanpa_kalibrasi, 2)}</td></tr>`,
+        )
+        .join("")}</tbody></table></div>
+    </section>`;
+  runCu();
+}
+
+function bTentang() {
+  const e = K.meta.ambang_era5_h0;
+  const arti = [
+    ["Normal", "Hujan di bawah ambang Waspada."],
+    ["Waspada", `Mulai ${fm(e.Waspada, 1)} mm/hari (acuan ERA5; sekitar 5% hari terhujan).`],
+    ["Siaga", `Mulai ${fm(e.Siaga, 1)} mm/hari (sekitar 2% hari terhujan).`],
+    ["Awas", `Mulai ${fm(e.Awas, 1)} mm/hari (sekitar 0,5% hari terhujan).`],
+  ];
+  V.innerHTML = `<div class="g4">
+      <section class="card fx">
+        <div class="ch"><h3>Tentang L-FEWS</h3></div>
+        <p class="ab">Dashboard peringatan dini banjir dan tanah longsor untuk 15 kabupaten/kota di Provinsi Lampung. Status ditentukan dengan membandingkan prakiraan hujan harian dengan ambang tiap wilayah, dilengkapi pola kejadian, risiko wilayah, simulator, dan kinerja uji.</p>
+        <p class="ab">Subtema: Lingkungan (isu lokal Lampung). Tim Daigaku Coffee Time, Universitas Jember.</p>
+      </section>
+      <section class="card fx">
+        <div class="ch"><h3>Arti Status</h3></div>
+        <table><tbody>${arti.map((a, i) => `<tr><td>${chipStatus(i)}</td><td>${a[1]}</td></tr>`).join("")}</tbody></table>
+        <p class="cap">Ambang pada dashboard dikalibrasi per wilayah untuk prakiraan.</p>
+      </section>
+    </div>
+    <section class="card fx">
+      <div class="ch"><h3>Sumber Data</h3></div>
+      <div class="sc"><table><thead><tr><th>Data</th><th>Penyedia</th><th>Periode</th><th>Kegunaan</th><th>Tautan</th></tr></thead><tbody>
+      ${SRC.map((s) => `<tr><td><b>${s[0]}</b></td><td>${s[1]}</td><td>${s[2]}</td><td>${s[3]}</td><td><a class="lk" href="${s[4]}" target="_blank" rel="noopener">Buka</a></td></tr>`).join("")}</tbody></table></div>
+    </section>
+    <div class="g4">
+      <section class="card fx">
+        <div class="ch"><h3>Keterbatasan</h3></div>
+        <ul class="lim">
+          <li>Label kejadian berasal dari laporan BNPB; kelengkapan pencatatan berubah antarperiode.</li>
+          <li>Hujan historis berupa reanalisis ERA5 pada satu titik per kabupaten/kota, bukan data stasiun.</li>
+          <li>Ambang prakiraan dikalibrasi per wilayah pada arsip prakiraan 2022 - 2026 tanpa label kejadian; hari ke-4 dan seterusnya indikatif.</li>
+          <li>Tingkat siaga menunjukkan frekuensi alarm, bukan risiko yang terbukti bertingkat.</li>
+        </ul>
+      </section>
+      <section class="card fx">
+        <div class="ch"><h3>Atribusi dan Tim</h3></div>
+        <ul class="lim">
+          <li>Data cuaca oleh Open-Meteo.com (CC BY 4.0).</li>
+          <li>Batas wilayah © OpenStreetMap contributors (ODbL).</li>
+          <li>Data bencana dan kependudukan: BNPB dan BPS, data publik pemerintah.</li>
+          <li>Tim Daigaku Coffee Time, Universitas Jember.</li>
+        </ul>
+      </section>
+    </div>`;
 }
 
 function go() {
@@ -430,7 +642,15 @@ function go() {
       return;
     }
     bAlert();
-  } else ({ pola: bPola, risiko: bRisiko, insight: bInsight, tentang: bTentang })[page]();
+  } else
+    ({
+      pola: bPola,
+      risiko: bRisiko,
+      simulator: bSim,
+      kinerja: bKinerja,
+      insight: bInsight,
+      tentang: bTentang,
+    })[page]();
   scrollTo(0, 0);
 }
 $("#nav").innerHTML = Object.entries(PG)

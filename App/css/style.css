@@ -705,3 +705,85 @@ ul.lim li {
     padding: 14px;
   }
 }
+
+.sl {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.sl .big {
+  font: 600 46px/1 var(--mono);
+}
+.sl .big em {
+  font-style: normal;
+  color: var(--g2);
+}
+.sl label {
+  font-weight: 600;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--g2);
+}
+select {
+  font: inherit;
+  padding: 5px 8px;
+  border: 1px solid var(--ln);
+  background: #fff;
+}
+.stc {
+  display: inline-block;
+  min-width: 74px;
+  padding: 1px 10px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+}
+.ab {
+  margin-bottom: 8px;
+}
+.gp {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  height: 190px;
+  border-bottom: 1px solid var(--ln);
+  padding-top: 18px;
+}
+.gc {
+  flex: 1;
+  height: 100%;
+}
+.gb {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 100%;
+}
+.gb div {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+}
+.gb i {
+  display: block;
+  width: 100%;
+  transform-origin: bottom;
+  animation: gr 0.7s both;
+}
+.gb em {
+  font: 600 13px var(--mono);
+  font-style: normal;
+}
+.vl small {
+  font-size: 10.5px;
+}
+.lc polyline.ln {
+  stroke-width: 2.6;
+}
